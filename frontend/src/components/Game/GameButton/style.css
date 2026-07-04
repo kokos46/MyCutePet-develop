@@ -1,0 +1,47 @@
+.gameButtonContainer{
+    display: inline-flex;
+    flex-direction: row;
+    margin-bottom: 7px;
+    user-select: none;
+}
+
+.gameButtonContainer .itemImage{
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.gameButtonContainer .itemImage .gameBackground{
+    pointer-events: none;
+}
+
+.gameButtonContainer .itemImage .gameIcon{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.gameButtonContainer .name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(-14px);
+    z-index: 1;
+}
+
+.gameButtonContainer .name .nameBackground{
+    display: block;
+    height: auto;
+    max-width: 100%;
+    pointer-events: none;
+}
+
+.gameButtonContainer .name .nameText{
+    position: absolute;
+    text-align: center;
+    color: white;
+    font-size: 25px;
+}

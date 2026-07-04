@@ -1,0 +1,17 @@
+.SleepRoomContainer {
+    flex: 1;
+}
+
+.sleepingPet{
+    position: relative;
+    top: 440px;
+    left: 169px;
+}
+
+.notSleepingPet{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none; /* Чтобы картинка не мешала кликать по кнопке */
+}

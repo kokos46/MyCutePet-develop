@@ -1,0 +1,50 @@
+.donateButtonContainer{
+    display: inline-flex;
+    flex-direction: row;
+    margin-bottom: 11px;
+    user-select: none;
+}
+
+.donateButtonContainer .itemImage{
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.donateButtonContainer .itemImage .shopItemBackground{
+    pointer-events: none;
+}
+
+.donateButtonContainer .itemImage .shopItem{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.donateButtonContainer .cost{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(-14px);
+    z-index: 1;
+}
+
+.donateButtonContainer .cost .costBackground{
+    display: block;
+    height: auto;
+    max-width: 100%;
+    pointer-events: none;
+}
+
+.donateButtonContainer .cost .costText{
+    position: absolute;
+    color: white;
+    font-size: 25px;
+}
+
+.itemImage .shopItemBackground:hover{
+    scale: 0.8;
+}

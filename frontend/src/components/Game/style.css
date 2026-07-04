@@ -1,0 +1,52 @@
+.gameContainer {
+    /* Растягиваем контейнер на всю высоту родителя (wrapper) */
+    height: 100%;
+    width: 100%;
+    max-width: 375px;
+    margin: 0 auto;
+    background-position: center;
+    background-size: cover; /* Чтобы фон заполнял всё пространство */
+    box-sizing: border-box;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    /* Убираем лишний padding-bottom, если он мешает кнопке сесть в пол */
+}
+
+.gameStateContainer {
+    display: flex;
+    flex-direction: column;
+    /* flex-grow: 1 заставляет этот блок "съесть" всё свободное место,
+       выталкивая нижнюю панель вниз */
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Немного уменьшил, чтобы влезло на небольшие экраны */
+    padding: 20px;
+}
+
+.togglegameButtons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+.gameButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2; /* Чтобы кнопка была поверх фона */
+}
+
+.gameBackText{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    cursor: pointer;
+}

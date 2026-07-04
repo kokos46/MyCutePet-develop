@@ -1,0 +1,115 @@
+.feed-window-container {
+    width: 100%;
+    height: 100%; /* Растягиваем на весь wrapper */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Распределяем элементы: верх, центр, низ */
+    padding: 20px 0 120px 0; /* Отступ снизу под меню */
+    box-sizing: border-box;
+}
+
+.crystalbar{
+    align-self: flex-start;
+}
+
+.petSprite{
+    max-width: 100%;
+    /*scale: 200%;*/
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+.petSprite img{
+    flex-grow: 1;
+    align-self: flex-end;
+    height: 50%;
+    width: 50%;
+    object-fit: contain;
+}
+
+
+/* ScrollBar.css */
+.scroll-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border-radius: 10px;
+    flex-grow: 1;
+}
+
+.scroll-arrow {
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.scroll-arrow:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.items-wrapper {
+    display: flex;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.food-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.food-emoji {
+    font-size: 40px;
+}
+
+  
+  .food-card.active {
+    transform: scale(1.2);
+    z-index: 2;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.2));
+  }
+
+  /* Для стрелок */
+  .scroll-arrow:disabled {
+    opacity: 0.3;
+    pointer-events: none;
+  }
+
+.food-scroll-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 150px; /* или адаптивная высота */
+    /*padding-bottom: 20px; !* чтобы избежать наложения с нижним меню *!*/
+    box-sizing: border-box;
+}
+
+.BottomMenuBar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 12px 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.0); /* если нужен фон, можно поменять */
+    z-index: 2;
+    position: relative; /* убираем возможное наложение */
+}
+
+.MenuButton img {
+    width: 60px;
+    height: auto;
+}

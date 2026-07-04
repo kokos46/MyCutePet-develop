@@ -1,0 +1,36 @@
+.crystalImg{
+    position: relative;
+    z-index: 2;
+}
+
+.crystalImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.crystalCountContainer{
+    display: inline-flex;
+    flex-direction: row;
+}
+
+.crystalCountBackground{
+    display: block;
+    height: auto;
+    max-width: 100%;
+    pointer-events: none;
+}
+
+.crystalCountText{
+    position: absolute;
+    color: white;
+    font-size: 15px;
+}
+
+.crystalCount{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(-15px);
+    z-index: 1;
+}

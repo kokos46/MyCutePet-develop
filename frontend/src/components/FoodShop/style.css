@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+.shopContainer {
+  /* Растягиваем на всё окно wrapper */
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 375px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden; /* Чтобы ничего не вылетало */
+}
+
+
+
+.foodShopContainer {
+  /* Этот блок теперь занимает всё свободное место над футером */
+  flex: 1;
+  background-image: url("../../assets/foodShop/shop/fdsShop.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Начинаем контент сверху */
+  align-items: center;
+  padding-top: 40px; /* Отступ для полок */
+  box-sizing: border-box;
+}
+
+
+.twoColumnsLayout {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* Уменьшаем зазор для 375px */
+  align-items: flex-start;
+  width: 100%;
+  padding: 0 10px;
+  flex: 1; /* Позволяет колонкам занимать центр */
+}
+
+.shopColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Расстояние между предметами на полке */
+  width: 45%;
+}
+
+.shopItemWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.itemPrice {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: white;
+  font-size: 20px;
+  font-family: 'Pixelify Sans', sans-serif;
+  z-index: 10;
+}
+
+.shopItemWrapper {
+  position: relative; /* Для абсолютного позиционирования цены */
+}
+
+.shopItem {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  background-image: url("../../assets/foodShop/shop/shop_item.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  transition: transform 0.3s;
+}
+
+.shopItem:hover {
+  transform: scale(1.02);
+}
+
+.shopItem {
+  object-fit:none;
+}
+
+
+
+/* Стили для нижней панели */
+.panelButtons {
+  display: flex;
+  justify-content: space-between; /* Разделяет кнопки по краям */
+  width: 100%;
+  padding: 0 20px; /* Добавляем отступы по бокам */
+}
+
+.panelButton:hover {
+  transform: scale(1.05);
+}
+.panelButton {
+  position: relative;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.panelButton:hover .buttonLabel {
+  opacity: 1;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7); /* Свечение */
+  transform: translateX(-50%) scale(1.1); /* Увеличение */
+}
+.buttonLabel {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: white;
+  font-size: 16px;
+
+  font-family: 'Pixelify Sans', sans-serif;
+   /* Изначально немного прозрачный */
+  transition: all 0.3s ease;
+}
+.footerPanel {
+  height: 105px;
+  width: 100%;
+  background-image: url("../../assets/foodShop/shop/basckgr_shop_buttons.png");
+  background-size: 100% 100%; /* Растягиваем фон ровно по размеру */
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0; /* Чтобы футер не сжимался */
+}
+
+
+
+
+.panelButtons {
+  display: flex;
+  gap: 40px; /* Расстояние между кнопками */
+}
+
+.panelButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+  position: relative;
+}
+
+.panelButton:hover {
+  transform: scale(1.05);
+}
+
+.buttonLabel {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 16px;
+  font-family: 'Pixelify Sans', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.panelButton:hover .buttonLabel {
+  opacity: 1;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+  transform: translateX(-50%) scale(1.1);
+}
+
+.foodShopBackButton {
+  /* Размещаем кнопку назад над футером */
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20px;
+  padding-bottom: 10px;
+}

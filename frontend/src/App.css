@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Pixelify Sans', sans-serif;
+}
+
+body{
+  background: var(--tg-theme-bg-color);
+  color: var(--tg-theme-text-color);
+}
+
+@font-face {
+  font-family: 'Pixelify Sans';
+  src: url('./assets/fonts/PixelifySans-VariableFont_wght.ttf');
+}

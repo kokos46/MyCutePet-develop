@@ -1,0 +1,30 @@
+.buttonsDonateShop {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    /*gap: 20px;*/
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    /*padding: 20px;*/
+    box-sizing: border-box;
+}
+
+.donateShopContainer {
+    background-image: url("../../assets/shop/shelf_shop.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /*height: 778px;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.donateShopBackButton {
+    align-self: center;
+    margin-top: 20px;
+}
